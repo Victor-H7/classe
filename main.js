@@ -98,15 +98,17 @@ class jogos {
         this.horasJogadas = hora
     }
 
-    avaliarJogo (){
-        if(nota = 0 || <=10)
-            console.log ("")
+    avaliarJogo (nota){
+        if(nota < 0 || nota > 10){
+            console.log ("Insira uma nota entre 0 e 10")
+        }
+        this.nota = nota 
     }
 }
 
-let jogo1 = new jogo ("GTA VI", "Ação", "Xbox S|X e Playstation 5", 100, 10)
-let jogo2 = new jogo ("The Last Of Us", "Terror", "Pc", 10, 10)
-let jogo3 = new jogo ("Minecraft","Criação", "Consoles e Pc", 500,10)
+let jogo1 = new jogos ("GTA VI", "Ação", "Xbox S|X e Playstation 5", 100, 10)
+let jogo2 = new jogos ("The Last Of Us", "Terror", "Pc", 10, 10)
+let jogo3 = new jogos ("Minecraft","Criação", "Consoles e Pc", 500,10)
 
 
 console.log(jogo1.mostrarJogo())
